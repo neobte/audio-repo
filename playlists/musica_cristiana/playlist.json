@@ -3,7 +3,7 @@
   "title": "Música Cristiana",
   "description": "En espera...",
   "coverUrl": "./assets/covers/night-drive.jpg",
-  "createdAt": "2026-11-28T02:41:18.547Z",
+  "createdAt": "2026-12-06T22:55:08.121Z",
   "totalTracks": 5,
   "tracks": [
     {
@@ -11,20 +11,20 @@
       "artist": "Cadena de coros",
       "title": "Cuándo el pueblo alaba a Dios",
       "album": "",
-      "audioUrl": "Cadena%20de%20coros%20-%20Cua%CC%81ndo%20el%20pueblo%20alaba%20a%20Dios.m4a",
-      "sizeBytes": 11246232,
-      "mimeType": "audio/mp4",
-      "durationSeconds": 695.378979
+      "audioUrl": "Cadena%20de%20coros%20-%20Cua%CC%81ndo%20el%20pueblo%20alaba%20a%20Dios.aac",
+      "sizeBytes": 11335138,
+      "mimeType": "audio/vnd.dlna.adts",
+      "durationSeconds": 696.29678
     },
     {
       "id": 2,
       "artist": "Cadena de coros 2020",
       "title": "Con mucha alegría y gozo, así se alaba a Dios",
       "album": "",
-      "audioUrl": "Cadena%20de%20coros%202020%20-%20Con%20mucha%20alegr%C3%ADa%20y%20gozo%2C%20as%C3%AD%20se%20alaba%20a%20Dios.m4a",
-      "sizeBytes": 18283004,
-      "mimeType": "audio/mp4",
-      "durationSeconds": 1501.936984
+      "audioUrl": "Cadena%20de%20coros%202020%20-%20Con%20mucha%20alegr%C3%ADa%20y%20gozo%2C%20as%C3%AD%20se%20alaba%20a%20Dios.aac",
+      "sizeBytes": 18476089,
+      "mimeType": "audio/vnd.dlna.adts",
+      "durationSeconds": 1505.303219
     },
     {
       "id": 3,
