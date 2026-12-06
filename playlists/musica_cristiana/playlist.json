@@ -3,7 +3,7 @@
   "title": "Música Cristiana",
   "description": "En espera...",
   "coverUrl": "./assets/covers/night-drive.jpg",
-  "createdAt": "2026-12-06T22:55:08.121Z",
+  "createdAt": "2026-12-06T23:09:31.615Z",
   "totalTracks": 5,
   "tracks": [
     {
@@ -48,10 +48,10 @@
     },
     {
       "id": 5,
-      "artist": "José Luís Rodríguez",
+      "artist": "José Luis Rodríguez",
       "title": "Se busca",
       "album": "",
-      "audioUrl": "Jos%C3%A9%20Lu%C3%ADs%20Rodr%C3%ADguez%20-%20Se%20busca.mp4",
+      "audioUrl": "Jos%C3%A9%20Luis%20Rodr%C3%ADguez%20-%20Se%20busca.mp4",
       "sizeBytes": 3796017,
       "mimeType": "video/mp4",
       "durationSeconds": 234.408004
