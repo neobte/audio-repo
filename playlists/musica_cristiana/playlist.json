@@ -1,13 +1,23 @@
 {
   "id": "playlist_001",
-  "title": "Música Cristiana",
+  "title": "En espera...",
   "description": "En espera...",
   "coverUrl": "./assets/covers/night-drive.jpg",
-  "createdAt": "2026-12-06T23:09:31.615Z",
-  "totalTracks": 5,
+  "createdAt": "2026-12-07T15:32:45.328Z",
+  "totalTracks": 6,
   "tracks": [
     {
       "id": 1,
+      "artist": "Alejandro Jaén",
+      "title": "Dame Fe",
+      "album": "",
+      "audioUrl": "Alejandro%20Ja%C3%A9n%20-%20Dame%20Fe.m4a",
+      "sizeBytes": 3324617,
+      "mimeType": "audio/mp4",
+      "durationSeconds": 205.52
+    },
+    {
+      "id": 2,
       "artist": "Cadena de coros",
       "title": "Cuándo el pueblo alaba a Dios",
       "album": "",
@@ -17,7 +27,7 @@
       "durationSeconds": 696.29678
     },
     {
-      "id": 2,
+      "id": 3,
       "artist": "Cadena de coros 2020",
       "title": "Con mucha alegría y gozo, así se alaba a Dios",
       "album": "",
@@ -27,7 +37,7 @@
       "durationSeconds": 1505.303219
     },
     {
-      "id": 3,
+      "id": 4,
       "artist": "Coro Menap",
       "title": "Yo he creído en un poder que no se toca Medley de coros",
       "album": "",
@@ -37,7 +47,7 @@
       "durationSeconds": 738.232018
     },
     {
-      "id": 4,
+      "id": 5,
       "artist": "Jesús Adrián Romero",
       "title": "Sumérgeme",
       "album": "",
@@ -47,7 +57,7 @@
       "durationSeconds": 308.12
     },
     {
-      "id": 5,
+      "id": 6,
       "artist": "José Luis Rodríguez",
       "title": "Se busca",
       "album": "",
