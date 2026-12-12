@@ -1,10 +1,10 @@
 {
   "id": "playlist_001",
-  "title": "En espera...",
+  "title": "Música Cristiana",
   "description": "En espera...",
   "coverUrl": "./assets/covers/night-drive.jpg",
-  "createdAt": "2026-12-07T15:32:45.328Z",
-  "totalTracks": 6,
+  "createdAt": "2026-12-12T17:02:01.915Z",
+  "totalTracks": 7,
   "tracks": [
     {
       "id": 1,
@@ -65,6 +65,16 @@
       "sizeBytes": 3796017,
       "mimeType": "video/mp4",
       "durationSeconds": 234.408004
+    },
+    {
+      "id": 7,
+      "artist": "Juan Carlos Alvarado",
+      "title": "El poderoso de Israel",
+      "album": "",
+      "audioUrl": "Juan%20Carlos%20Alvarado%20-%20El%20poderoso%20de%20Israel.mp3",
+      "sizeBytes": 11888150,
+      "mimeType": "audio/mpeg",
+      "durationSeconds": 495.281632
     }
   ]
 }
