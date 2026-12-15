@@ -1,13 +1,33 @@
 {
   "id": "playlist_001",
-  "title": "Julify",
+  "title": "En espera...",
   "description": "En espera...",
   "coverUrl": "./assets/covers/night-drive.jpg",
-  "createdAt": "2026-09-17T12:32:55.083Z",
-  "totalTracks": 18,
+  "createdAt": "2026-12-15T17:54:29.028Z",
+  "totalTracks": 25,
   "tracks": [
     {
       "id": 1,
+      "artist": "Beach House",
+      "title": "Space Song",
+      "album": "",
+      "audioUrl": "Beach%20House%20-%20Space%20Song.m4a",
+      "sizeBytes": 5187875,
+      "mimeType": "audio/mp4",
+      "durationSeconds": 320.505034
+    },
+    {
+      "id": 2,
+      "artist": "Bob Marley",
+      "title": "Jamming",
+      "album": "",
+      "audioUrl": "Bob%20Marley%20-%20Jamming.m4a",
+      "sizeBytes": 3455080,
+      "mimeType": "audio/mp4",
+      "durationSeconds": 213.437823
+    },
+    {
+      "id": 3,
       "artist": "Francisco Cespedes",
       "title": "Todo Es Un Misterio",
       "album": "",
@@ -17,7 +37,17 @@
       "durationSeconds": 223.573333
     },
     {
-      "id": 2,
+      "id": 4,
+      "artist": "Frankie Ruiz ",
+      "title": "Tú Con Él",
+      "album": "",
+      "audioUrl": "Frankie%20Ruiz%20%20-%20T%C3%BA%20Con%20%C3%89l.m4a",
+      "sizeBytes": 4880093,
+      "mimeType": "audio/mp4",
+      "durationSeconds": 301.487891
+    },
+    {
+      "id": 5,
       "artist": "Gianluca Grignani",
       "title": "Mi Historia Entre Tus Dedos",
       "album": "",
@@ -27,7 +57,7 @@
       "durationSeconds": 306.340861
     },
     {
-      "id": 3,
+      "id": 6,
       "artist": "Grupo Río",
       "title": "Todo Estaba Bien",
       "album": "",
@@ -37,7 +67,7 @@
       "durationSeconds": 290.48
     },
     {
-      "id": 4,
+      "id": 7,
       "artist": "Justin Hurwitz",
       "title": "Fletcher's Song In Club",
       "album": "",
@@ -47,7 +77,27 @@
       "durationSeconds": 89.026666
     },
     {
-      "id": 5,
+      "id": 8,
+      "artist": "Los Titanes",
+      "title": "Diré Que Te Amo",
+      "album": "",
+      "audioUrl": "Los%20Titanes%20-%20Dir%C3%A9%20Que%20Te%20Amo.m4a",
+      "sizeBytes": 4310766,
+      "mimeType": "audio/mp4",
+      "durationSeconds": 266.183129
+    },
+    {
+      "id": 9,
+      "artist": "Los Titanes",
+      "title": "Sobredosis",
+      "album": "",
+      "audioUrl": "Los%20Titanes%20-%20Sobredosis.m4a",
+      "sizeBytes": 4045568,
+      "mimeType": "audio/mp4",
+      "durationSeconds": 249.878639
+    },
+    {
+      "id": 10,
       "artist": "Mar de Copas",
       "title": "Suna",
       "album": "",
@@ -57,7 +107,17 @@
       "durationSeconds": 260.693333
     },
     {
-      "id": 6,
+      "id": 11,
+      "artist": "Mar de Copas",
+      "title": "Un Día Sin Sexo",
+      "album": "",
+      "audioUrl": "Mar%20de%20Copas%20-%20Un%20D%C3%ADa%20Sin%20Sexo.m4a",
+      "sizeBytes": 4451668,
+      "mimeType": "audio/mp4",
+      "durationSeconds": 248.523174
+    },
+    {
+      "id": 12,
       "artist": "Michael Sembello",
       "title": "Maniac",
       "album": "",
@@ -67,7 +127,7 @@
       "durationSeconds": 244.706666
     },
     {
-      "id": 7,
+      "id": 13,
       "artist": "Miranda",
       "title": "Tu Misterioso Alguien",
       "album": "",
@@ -77,7 +137,7 @@
       "durationSeconds": 243.653333
     },
     {
-      "id": 8,
+      "id": 14,
       "artist": "Nino Segarra",
       "title": "Como Amigo Si, Como Amante No",
       "album": "",
@@ -87,7 +147,7 @@
       "durationSeconds": 286.30204
     },
     {
-      "id": 9,
+      "id": 15,
       "artist": "Nino Segarra",
       "title": "Entre La Espada y La Pared",
       "album": "",
@@ -97,7 +157,7 @@
       "durationSeconds": 344.166167
     },
     {
-      "id": 10,
+      "id": 16,
       "artist": "Orlando Netti",
       "title": "Clásico",
       "album": "",
@@ -107,7 +167,7 @@
       "durationSeconds": 241.085147
     },
     {
-      "id": 11,
+      "id": 17,
       "artist": "Orquesta Inmensidad",
       "title": "Ay! Que Amor",
       "album": "",
@@ -117,7 +177,7 @@
       "durationSeconds": 234.053333
     },
     {
-      "id": 12,
+      "id": 18,
       "artist": "Pedro Suárez Vértiz",
       "title": "Te Siento De Sólo Pensar",
       "album": "",
@@ -127,7 +187,7 @@
       "durationSeconds": 202.408344
     },
     {
-      "id": 13,
+      "id": 19,
       "artist": "Pet Shop Boys",
       "title": "Always On My Mind",
       "album": "",
@@ -137,17 +197,17 @@
       "durationSeconds": 234.906666
     },
     {
-      "id": 14,
+      "id": 20,
       "artist": "Q Lazzarus",
       "title": "Goodbye Horses",
       "album": "",
       "audioUrl": "Q%20Lazzarus%20-%20Goodbye%20Horses.m4a",
       "sizeBytes": 7565119,
       "mimeType": "audio/mp4",
-      "durationSeconds": 317.076
+      "durationSeconds": 317.033
     },
     {
-      "id": 15,
+      "id": 21,
       "artist": "Simply Red",
       "title": "Sunrise",
       "album": "",
@@ -157,7 +217,17 @@
       "durationSeconds": 199.32
     },
     {
-      "id": 16,
+      "id": 22,
+      "artist": "Soda Stereo",
+      "title": "Trátame Suavemente",
+      "album": "",
+      "audioUrl": "Soda%20Stereo%20-%20Tr%C3%A1tame%20Suavemente.m4a",
+      "sizeBytes": 3276968,
+      "mimeType": "audio/mp4",
+      "durationSeconds": 202.431564
+    },
+    {
+      "id": 23,
       "artist": "Virus",
       "title": "Sin Disfraz",
       "album": "",
@@ -167,7 +237,7 @@
       "durationSeconds": 330.303854
     },
     {
-      "id": 17,
+      "id": 24,
       "artist": "Walter Murphy",
       "title": "A Fifth Of Beethoven",
       "album": "",
@@ -177,7 +247,7 @@
       "durationSeconds": 183.816
     },
     {
-      "id": 18,
+      "id": 25,
       "artist": "Willie Gonzalez",
       "title": "Hazme Olvidarla",
       "album": "",
