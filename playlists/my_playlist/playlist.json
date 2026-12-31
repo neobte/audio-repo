@@ -3,28 +3,28 @@
   "title": "En espera...",
   "description": "En espera...",
   "coverUrl": "./assets/covers/night-drive.jpg",
-  "createdAt": "2026-12-15T17:54:29.028Z",
+  "createdAt": "2026-12-31T15:19:55.946Z",
   "totalTracks": 25,
   "tracks": [
     {
       "id": 1,
-      "artist": "Beach House",
-      "title": "Space Song",
+      "artist": "Arena Hash",
+      "title": "Cómo Te Va Mi Amor",
       "album": "",
-      "audioUrl": "Beach%20House%20-%20Space%20Song.m4a",
-      "sizeBytes": 5187875,
+      "audioUrl": "Arena%20Hash%20-%20Co%CC%81mo%20Te%20Va%20Mi%20Amor.m4a",
+      "sizeBytes": 5334819,
       "mimeType": "audio/mp4",
-      "durationSeconds": 320.505034
+      "durationSeconds": 329.584036
     },
     {
       "id": 2,
-      "artist": "Bob Marley",
-      "title": "Jamming",
+      "artist": "Arena Hash",
+      "title": "Mil Horas De Amor",
       "album": "",
-      "audioUrl": "Bob%20Marley%20-%20Jamming.m4a",
-      "sizeBytes": 3455080,
+      "audioUrl": "Arena%20Hash%20-%20Mil%20Horas%20De%20Amor.m4a",
+      "sizeBytes": 1992799,
       "mimeType": "audio/mp4",
-      "durationSeconds": 213.437823
+      "durationSeconds": 123.088979
     },
     {
       "id": 3,
@@ -108,16 +108,6 @@
     },
     {
       "id": 11,
-      "artist": "Mar de Copas",
-      "title": "Un Día Sin Sexo",
-      "album": "",
-      "audioUrl": "Mar%20de%20Copas%20-%20Un%20D%C3%ADa%20Sin%20Sexo.m4a",
-      "sizeBytes": 4451668,
-      "mimeType": "audio/mp4",
-      "durationSeconds": 248.523174
-    },
-    {
-      "id": 12,
       "artist": "Michael Sembello",
       "title": "Maniac",
       "album": "",
@@ -127,7 +117,7 @@
       "durationSeconds": 244.706666
     },
     {
-      "id": 13,
+      "id": 12,
       "artist": "Miranda",
       "title": "Tu Misterioso Alguien",
       "album": "",
@@ -137,7 +127,7 @@
       "durationSeconds": 243.653333
     },
     {
-      "id": 14,
+      "id": 13,
       "artist": "Nino Segarra",
       "title": "Como Amigo Si, Como Amante No",
       "album": "",
@@ -147,7 +137,7 @@
       "durationSeconds": 286.30204
     },
     {
-      "id": 15,
+      "id": 14,
       "artist": "Nino Segarra",
       "title": "Entre La Espada y La Pared",
       "album": "",
@@ -157,7 +147,7 @@
       "durationSeconds": 344.166167
     },
     {
-      "id": 16,
+      "id": 15,
       "artist": "Orlando Netti",
       "title": "Clásico",
       "album": "",
@@ -167,7 +157,7 @@
       "durationSeconds": 241.085147
     },
     {
-      "id": 17,
+      "id": 16,
       "artist": "Orquesta Inmensidad",
       "title": "Ay! Que Amor",
       "album": "",
@@ -177,7 +167,7 @@
       "durationSeconds": 234.053333
     },
     {
-      "id": 18,
+      "id": 17,
       "artist": "Pedro Suárez Vértiz",
       "title": "Te Siento De Sólo Pensar",
       "album": "",
@@ -187,7 +177,7 @@
       "durationSeconds": 202.408344
     },
     {
-      "id": 19,
+      "id": 18,
       "artist": "Pet Shop Boys",
       "title": "Always On My Mind",
       "album": "",
@@ -197,7 +187,7 @@
       "durationSeconds": 234.906666
     },
     {
-      "id": 20,
+      "id": 19,
       "artist": "Q Lazzarus",
       "title": "Goodbye Horses",
       "album": "",
@@ -205,6 +195,16 @@
       "sizeBytes": 7565119,
       "mimeType": "audio/mp4",
       "durationSeconds": 317.033
+    },
+    {
+      "id": 20,
+      "artist": "Rubby Haddock and Orchestra",
+      "title": "Todo Me Huele A Ti",
+      "album": "",
+      "audioUrl": "Rubby%20Haddock%20and%20Orchestra%20-%20Todo%20Me%20Huele%20A%20Ti.m4a",
+      "sizeBytes": 5232303,
+      "mimeType": "audio/mp4",
+      "durationSeconds": 323.16
     },
     {
       "id": 21,
